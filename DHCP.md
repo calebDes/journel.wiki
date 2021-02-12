@@ -1,0 +1,1 @@
+I set up DHCP through pfsense through a simple configuration by allowing DHCP through the LAN and filling out necessary information. Then after I went to my work station changed the ip from static to dhcp and searched my ip and got it.
